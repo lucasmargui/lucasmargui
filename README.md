@@ -1,55 +1,115 @@
 
-<h1 align="center">Hi 👋, I'm Lucas</h1>
-<h3 align="center">A passionate Fullstack developer</h3>
+# Lucas Martins
 
-###
+**Full Stack Developer | Software Engineering & Applied AI**
+
+Brazil · [GitHub](https://github.com/lucasmargui) · [Email](mailto:lucasmargui@outlook.com)
+
+---
+
+## About
+
+I'm a software developer focused on building reliable, scalable and maintainable applications, working across frontend, backend and infrastructure.
+
+My interests go beyond application development. I enjoy understanding how systems behave under load, how services communicate and how architectural decisions impact performance, reliability and maintainability.
+
+Currently, I'm exploring applied artificial intelligence, with a particular interest in retrieval systems, agentic workflows and the integration of LLMs into real-world applications.
+
+## Engineering Focus
+
+- **Software Architecture:** modular applications, microservices and distributed systems.
+- **Backend Engineering:** REST APIs, asynchronous processing, message brokers and service integration.
+- **Frontend Engineering:** responsive interfaces, dashboards and reusable components.
+- **Data & Performance:** database optimization, caching, concurrency and high-volume processing.
+- **Infrastructure:** containerization, deployment, monitoring and observability.
+- **Applied AI:** RAG pipelines, retrieval evaluation, LLM orchestration and agentic systems.
+
+## Technical Stack
+
+#### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cs,php,html,css&theme=dark" />
+</p>
+
+#### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,django,dotnet,laravel&theme=dark" />
+</p>
+
+#### Frontend & Mobile
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,vuetify,flutter,bootstrap&theme=dark" />
+</p>
+
+#### Databases & Messaging
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,firebase,rabbitmq&theme=dark" />
+</p>
+
+#### Infrastructure & Observability
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,grafana,prometheus&theme=dark" />
+</p>
+
+#### Development & Testing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,jest,cypress,postman,figma&theme=dark" />
+</p>
+
+## Applied AI & Research
+
+I'm currently developing practical experiments and learning environments to understand how AI-powered systems can be designed, evaluated and integrated into software applications.
+
+| Area | Topics |
+| :--- | :--- |
+| Retrieval-Augmented Generation | Document ingestion, embeddings, vector search and context retrieval |
+| Advanced Retrieval | Hybrid search, query rewriting, RRF and reranking |
+| Agentic Systems | Tool calling, tool scoping, state management and multi-agent workflows |
+| LLM Engineering | Prompt engineering, structured outputs and model integration |
+| Evaluation | Retrieval quality, groundedness and comparative benchmarks |
+| Local AI | Local model inference and experimentation with Ollama |
+
+**Currently exploring:** LangChain, LangGraph, Ollama and vector databases.
+
+## Engineering Principles
+
+- Keep systems simple, modular and testable.
+- Measure performance before introducing optimizations.
+- Design for reliability and maintainability.
+- Prefer clear boundaries and loosely coupled services.
+- Treat observability as part of the architecture.
+- Evaluate AI systems before trusting their outputs.
+
+## GitHub Activity
 
 <div align="center">
   <a href="https://github.com/lucasmargui">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucasmargui&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasmargui&layout=compact&langs_count=7&theme=dracula"/>
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api?username=lucasmargui&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true&hide_title=true"
+      alt="GitHub statistics"
+    />
+  </a>
+  <a href="https://github.com/lucasmargui">
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasmargui&layout=compact&langs_count=8&hide_border=true&theme=transparent"
+      alt="Most used languages"
+    />
+  </a>
 </div>
- 
 
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lucasmargui&label=Profile%20views&color=0e75b6&style=flat" alt="lucasmargui" /> </p>
+## Contact
 
-- 🌱 I’m currently learning **Python**
+Feel free to reach out to discuss software engineering, architecture, open-source projects or applied artificial intelligence.
 
-- 👨‍💻 All of my projects are available at [https://github.com/lucasmargui](https://github.com/lucasmargui)
-
-- 💬 Ask me about **React, Vue, Flutter, C#, Laravel, VB.Net, Python**
-
-- 📫 How to reach me **lucasmargui@outlook.com**
-
-
-## Languages and Tools :
-<div>
-
-### Languages:
-| C# | Python | PHP | JS | TYPESCRIPT | HTML | CSS |
-|----|--------|-----|----|------------|------|-----|
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="55" height="55"/>  | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="55" height="55"/>| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" title="Php" alt="php" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="55" height="55"/>  | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="55" height="55"/>
-
-### Frameworks:
-| .NET | Django | Laravel | Vue.js | Nuxt.js | Next.js | React | Vuetify | Flutter | Bootstrap | 
-|------|--------|--------|--------|---------|---------|-------|---------|---------|-----------|
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="bootstrap" width="55" height="55"/> | <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original-wordmark.svg" alt="bootstrap" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="55" height="55"/> | <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="55" height="55"/> | <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="55" height="55"/> | <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="55" height="55"/> | <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="55" height="55"/>
-
-
-### Database:
-
-| MySQL |  Postgres | SQLite | MongoDB | Firebase |
-|-------|---------|----------|---------|----------|
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="pg" alt="pg" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original-wordmark.svg" title="SQLite" alt="SQLite" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original-wordmark.svg" alt="firebase" width="55" height="55"/>
-
-### Environments, Testing, Other:
-
-Nodejs | Git | Jest | Docker | Figma | Cypress | Postman |
-|------|-----|------|---------|--------|-------|---------|
-| <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="nodejs" alt="NodeJS" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="55" height="55"/> | <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="55" height="55"/> | <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="55" height="55"/> | <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="55" height="55"/> | <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original-wordmark.svg" title="Postman" alt="Postman" width="55" height="55"/>
-
-
-
-
-
+[![Email](https://img.shields.io/badge/Email-lucasmargui%40outlook.com-333333?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:lucasmargui@outlook.com)
+[![GitHub](https://img.shields.io/badge/GitHub-lucasmargui-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/lucasmargui)
